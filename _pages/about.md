@@ -8,9 +8,9 @@ redirect_from:
 <article class="page-content prose" markdown="1">
 {% include academic-page-intro.html %}
 
-I’m Ningyuan Liu, an undergraduate researcher at **HCP Lab @ SYSU** and a Computer Science student at [Sun Yat-sen University]({{ site.author.university_url }}) in Guangzhou, China. I expect to graduate in 2028 and am applying to Ph.D. programs for Fall 2028.
+I’m Ningyuan Liu, a Computer Science undergraduate at [Sun Yat-sen University]({{ site.author.university_url }}). I conduct research in the **Human Cyber Physical Intelligence Integration Lab**, advised by [Prof. Keze Wang](https://kezewang.com/). I expect to graduate in 2028 and am applying to Ph.D. programs for Fall 2028.
 
-I study how to make language and vision-language models more reliable and efficient, with a focus on visual grounding, hallucination correction, adaptive computation, and multi-agent coordination. My work has appeared at **ICML, NeurIPS, ICLR, AAAI and so on**, including a **NeurIPS 2026 Spotlight**. My recent papers **VA-OPD** and **BanditVID** were accepted to **AAAI 2027**.
+My research lies at the intersection of machine learning, intelligent agents, and computing systems. I’m interested in advancing the capabilities, reliability, and efficiency of language and multimodal models. My work has appeared at **ICML, NeurIPS, ICLR, AAAI and so on**.
 
 ## Research Interests
 
