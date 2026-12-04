@@ -1,0 +1,6 @@
+<div class="paper-links">
+  {% if include.paper.conferenceurl %}<a href="{{ include.paper.conferenceurl }}">Conference</a>{% endif %}
+  {% if include.paper.paperurl %}<a href="{{ include.paper.paperurl }}">arXiv</a>{% endif %}
+  {% if include.paper.pdfurl %}<a href="{{ include.paper.pdfurl | relative_url }}">PDF</a>{% endif %}
+  {% if include.paper.codeurl %}<a href="{{ include.paper.codeurl }}">Code</a>{% endif %}
+</div>

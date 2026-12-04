@@ -1,39 +1,47 @@
 ---
-layout: archive
-title: "CV"
+layout: academic
+title: CV
 permalink: /cv/
-author_profile: true
 redirect_from:
   - /resume
 ---
+<article class="page-content prose" markdown="1">
+{% include academic-page-intro.html %}
 
-{% include base_path %}
+## Education
 
-Education
-======
-* Ph.D. in Computer Science (planned), applying for the Fall 2028 cycle
-* B.S. in Computer Science, Sun Yat-sen University, 2028 (expected)
-  * Currently a second-year undergraduate, Guangzhou, China.
+- **B.S. in Computer Science**, Sun Yat-sen University, 2028 (expected)
+- Applying for Ph.D. programs for Fall 2028
 
-Research Interests
-======
-* Machine learning — large language models, vision-language models, and multi-agent systems.
+## Research Interests
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+{% include academic-interests.html %}
 
-Academic Service
-======
-* Reviewer: ICML, NeurIPS, TMLR
+## Publications
 
-Skills
-======
-* Languages: C/C++, Python
+<ul class="cv-publications">
+  {% assign papers = site.publications | sort: 'date' | reverse %}
+  {% for paper in papers %}
+    <li>
+      <a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a>
+      <p class="publication-authors">{% include academic-authors.html paper=paper %}</p>
+      <span class="publication-venue">{% include academic-venue.html paper=paper %}</span>
+    </li>
+  {% endfor %}
+</ul>
 
-Contact
-======
-* Email: liuny7@mail2.sysu.edu.cn
-* GitHub: [basicname](https://github.com/basicname)
+## Academic Service
+
+- Reviewer for ICML, NeurIPS, and TMLR
+- ICML Gold Reviewer
+
+## Skills
+
+C/C++ and Python
+
+## Contact
+
+[{{ site.author.email }}](mailto:{{ site.author.email }})
+
+{% include academic-contact.html %}
+</article>

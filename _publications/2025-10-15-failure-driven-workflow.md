@@ -5,7 +5,12 @@ category: preprints
 permalink: /publication/2025-10-15-failure-driven-workflow
 excerpt: 'Iterative refinement of multi-agent workflows guided by observed failure modes.'
 date: 2025-10-15
-venue: 'arXiv:2510.10035'
+venue: arXiv preprint
 paperurl: 'https://arxiv.org/abs/2510.10035'
-citation: 'J. Zhang, K. Cai, Q. Zeng, <b>N. Liu</b>, S. Fan, Z. Chen, K. Wang. (2025). &quot;Failure-Driven Workflow Refinement.&quot; <i>arXiv preprint arXiv:2510.10035</i>.'
+authors: Jusheng Zhang, Kaitong Cai, Qinglin Zeng, Ningyuan Liu, Stephen Fan, Ziliang Chen, Keze Wang
+figure: failure-driven-workflow
+figure_source: https://arxiv.org/pdf/2510.10035#page=4
+figure_credit: Figure 2 from Failure-Driven Workflow Refinement
+figure_alt: "Overview of CE-Graph: failure signatures, clustering of failure modes, and verified workflow graph edits."
+figure_from_pdf: true
 ---

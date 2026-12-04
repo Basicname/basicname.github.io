@@ -1,0 +1,4 @@
+{% assign authors = include.paper.authors | split: ', ' -%}
+{% for author in authors -%}
+  {% if author == site.author.name %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}
+{%- endfor %}

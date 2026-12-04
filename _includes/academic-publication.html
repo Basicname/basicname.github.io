@@ -1,0 +1,16 @@
+{% assign paper = include.paper %}
+{% assign paper_url = paper.url | relative_url %}
+<li class="publication-row{% if paper.figure %} has-figure{% endif %}">
+  {% if paper.figure %}
+    <a class="publication-preview" href="{{ paper_url }}#figure" aria-label="View figure for {{ paper.title | escape }}">
+      <img src="{{ '/images/research/' | append: paper.figure | append: '.webp' | relative_url }}" alt="{{ paper.figure_alt | escape }}" loading="lazy" decoding="async">
+    </a>
+  {% endif %}
+  <div class="publication-info">
+    <p class="publication-venue">{% include academic-venue.html paper=paper %}</p>
+    <h3><a href="{{ paper_url }}">{{ paper.title | escape }}</a></h3>
+    <p class="publication-authors">{% include academic-authors.html paper=paper %}</p>
+    <p class="publication-summary">{{ paper.excerpt | strip_html | escape }}</p>
+    {% include academic-paper-links.html paper=paper %}
+  </div>
+</li>

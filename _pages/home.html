@@ -1,0 +1,58 @@
+---
+layout: academic
+permalink: /
+---
+<section class="profile" aria-labelledby="profile-title">
+  <aside class="profile-sidebar">
+    <img class="avatar" src="{{ '/images/' | append: site.author.avatar | relative_url }}" width="460" height="460" alt="Ningyuan Liu’s profile avatar" fetchpriority="high">
+    {% include academic-contact.html %}
+    <div class="affiliation">
+      <a href="{{ site.author.university_url }}">{{ site.author.employer }}</a>
+      <span>{{ site.author.location }}</span>
+    </div>
+  </aside>
+  <div class="profile-copy">
+    <h1 id="profile-title">{{ site.author.name }}</h1>
+    <p class="profile-role">Computer Science undergraduate at <a href="{{ site.author.university_url }}">{{ site.author.employer }}</a></p>
+    <p>I’m an undergraduate researcher at <strong>HCP Lab @ SYSU</strong>, studying Computer Science at Sun Yat-sen University in Guangzhou, China. I expect to receive my B.S. in 2028 and am applying to Ph.D. programs for Fall 2028.</p>
+    <p>My research focuses on making language and vision-language models more reliable and efficient. I work on visual grounding, hallucination correction, adaptive token allocation, and multi-agent coordination.</p>
+    <p>I’ve co-authored papers at <strong>ICML, NeurIPS, ICLR, AAAI and so on</strong>, including two papers accepted to AAAI 2027 and a NeurIPS 2026 Spotlight. My work has received <a href="{{ site.author.googlescholar }}">over 150 citations on Google Scholar</a>. I also review for <strong>ICML, NeurIPS, and TMLR</strong> and received the <strong>ICML Gold Reviewer</strong> recognition.</p>
+    {% include academic-interests.html %}
+    <a class="more-link" href="{{ '/about/' | relative_url }}">More about me →</a>
+  </div>
+</section>
+
+{% assign featured = site.publications | where_exp: 'paper', 'paper.feature_order' | sort: 'feature_order' %}
+{% assign news = site.publications | where_exp: 'paper', 'paper.news_title' | sort: 'date' | reverse %}
+{% if news.size > 0 %}
+<section class="home-section" aria-labelledby="news-title">
+  <div class="section-heading">
+    <h2 id="news-title">News</h2>
+  </div>
+  {% for spotlight in news %}
+  <div class="news-item">
+    <time datetime="{{ spotlight.date | date: '%Y-%m' }}">{{ spotlight.date | date: '%b %Y' }}</time>
+    <p><a href="{{ spotlight.url | relative_url }}">{{ spotlight.news_title | escape }}</a> was accepted to <strong>{{ spotlight.venue | escape }}{% if spotlight.award %} as a {{ spotlight.award | escape }}{% endif %}</strong>.</p>
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+
+<section class="home-section" id="research" aria-labelledby="research-title">
+  <div class="section-heading">
+    <h2 id="research-title">Selected Research</h2>
+    <a class="more-link" href="{{ '/publications/' | relative_url }}">All publications →</a>
+  </div>
+  <ul class="publication-list">
+    {% for paper in featured %}
+      {% include academic-publication.html paper=paper %}
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="home-section" id="academic-service" aria-labelledby="service-title">
+  <div class="section-heading">
+    <h2 id="service-title">Academic Service</h2>
+  </div>
+  <p>I review for ICML, NeurIPS, and TMLR. I received the <strong>ICML Gold Reviewer</strong> recognition.</p>
+</section>

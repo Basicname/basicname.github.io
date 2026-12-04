@@ -1,0 +1,24 @@
+---
+layout: academic
+---
+<article class="page-content paper-detail">
+  <a class="back-link" href="{{ '/publications/' | relative_url }}">← All publications</a>
+  <header class="page-intro">
+    <p class="publication-venue">{% include academic-venue.html paper=page %}</p>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="publication-authors">{% include academic-authors.html paper=page %}</p>
+    {% include academic-paper-links.html paper=page %}
+  </header>
+  <p>{{ page.excerpt | strip_html | escape }}</p>
+  {{ content }}
+  {% if page.figure %}
+    <figure id="figure" class="paper-figure">
+      {% if page.figure_source %}<a href="{{ page.figure_source }}">{% endif %}
+        <img src="{{ '/images/research/' | append: page.figure | append: '.webp' | relative_url }}" alt="{{ page.figure_alt | escape }}">
+      {% if page.figure_source %}</a>{% endif %}
+      <figcaption>
+        {% if page.figure_source %}<a href="{{ page.figure_source }}">{{ page.figure_credit | escape }}</a>{% else %}{{ page.figure_credit | escape }}{% endif %} · {% if page.figure_from_pdf %}Extracted from the paper{% else %}Resized from the original · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>{% endif %}
+      </figcaption>
+    </figure>
+  {% endif %}
+</article>

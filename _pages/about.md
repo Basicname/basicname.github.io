@@ -1,52 +1,30 @@
 ---
-permalink: /
-title: "Hi, I'm Ningyuan Liu (刘宁远)"
-author_profile: true
-redirect_from: 
-  - /about/
+layout: academic
+title: About
+permalink: /about/
+redirect_from:
   - /about.html
 ---
+<article class="page-content prose" markdown="1">
+{% include academic-page-intro.html %}
 
-Ningyuan Liu is an undergraduate student at
-[Sun Yat-sen University](https://www.sysu.edu.cn/) and is expected to receive his
-B.S. degree in Computer Science in 2028. His research interests lie in
-**large language models**, **vision-language models**, and **intelligent agents**.
-He has authored multiple papers published at leading AI conferences, including
-**ICML**, **NeurIPS**, **AAAI**, and **ICASSP**. His work has received over
-**100 citations**. In addition, he serves as a reviewer for major machine learning
-venues such as **ICML**, **NeurIPS**, and **TMLR**, and has been recognized as an
-**ICML Gold Reviewer**.
+I’m Ningyuan Liu, an undergraduate researcher at **HCP Lab @ SYSU** and a Computer Science student at [Sun Yat-sen University]({{ site.author.university_url }}) in Guangzhou, China. I expect to graduate in 2028 and am applying to Ph.D. programs for Fall 2028.
 
-## Research
+I study how to make language and vision-language models more reliable and efficient, with a focus on visual grounding, hallucination correction, adaptive computation, and multi-agent coordination. My work has appeared at **ICML, NeurIPS, ICLR, AAAI and so on**, including a **NeurIPS 2026 Spotlight**. My recent papers **VA-OPD** and **BanditVID** were accepted to **AAAI 2027**.
 
-- **Multi-agent LLM systems.** Coordinating specialized LLM experts under cost
-  and latency constraints — using Bayesian bandits to route each query to the
-  right expert
-  ([KABB](/publication/2025-07-01-kabb), ICML 2025).
-- **Agent-driven training optimization.** Treating hyperparameter and loss
-  choices as decisions for a bandit-based agent that adapts data augmentation,
-  optimizers, learning rates, and losses on the fly during training of
-  multi-label image classifiers
-  ([MAT-Agent](/publication/2025-12-01-mat-agent), NeurIPS 2025).
-- **Reliable LLMs.** Correcting hallucinations in large language models at
-  inference time via dynamic neuron perturbation
-  ([LLM-CAS](/publication/2026-02-01-llm-cas), AAAI 2026).
-- **Robust vision-language models.** Improving out-of-distribution robustness
-  of VLMs through dynamic representation optimization
-  ([GTMA](/publication/2026-04-01-gtma), ICASSP 2026).
+## Research Interests
 
-See my [Publications](/publications/) page for the full list.
+{% include academic-interests.html %}
+
+My work includes expert coordination under cost and latency constraints ([KABB]({{ '/publication/2025-07-01-kabb' | relative_url }})), adaptive training with bandit-based agents ([MAT-Agent]({{ '/publication/2025-12-01-mat-agent' | relative_url }})), hallucination correction in large language models ([LLM-CAS]({{ '/publication/2026-02-01-llm-cas' | relative_url }})), and robust vision-language models ([GTMA]({{ '/publication/2026-04-01-gtma' | relative_url }})). My work has received [over 150 citations on Google Scholar]({{ site.author.googlescholar }}). See my [publications]({{ '/publications/' | relative_url }}) for the full list.
 
 ## Academic Service
 
-I serve as a reviewer for several major machine learning venues:
-
-- **ICML** — recognized as an **ICML Gold Reviewer**.
-- **NeurIPS** — reviewer.
-- **TMLR** (Transactions on Machine Learning Research) — reviewer.
+I review for ICML, NeurIPS, and Transactions on Machine Learning Research (TMLR). I was recognized as an **ICML Gold Reviewer**.
 
 ## Contact
 
-Feel free to reach out at **[liuny7@mail2.sysu.edu.cn](mailto:liuny7@mail2.sysu.edu.cn)**.
-You can also find me on [Google Scholar](https://scholar.google.com/citations?user=alvqq_4AAAAJ)
-and [GitHub](https://github.com/basicname).
+You can reach me at [{{ site.author.email }}](mailto:{{ site.author.email }}).
+
+{% include academic-contact.html %}
+</article>

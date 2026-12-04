@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Ningyuan Liu"
 title_separator          : "-"
 name                     : &name "Ningyuan Liu"
-description              : &description "Ningyuan Liu — CS undergraduate at Sun Yat-sen University, applying for a PhD (Fall 2028). Machine learning: LLMs, vision-language models, multi-agent systems."
+description              : &description "Ningyuan Liu — CS undergraduate at Sun Yat-sen University, applying for a PhD (Fall 2028). Research on language and vision-language models, intelligent agents, high-performance computing, and hardware acceleration."
 url                      : https://basicname.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "basicname/basicname.github.io"
@@ -24,9 +24,16 @@ author:
   avatar           : "github-avatar.jpg"
   name             : "Ningyuan Liu"
   pronouns         : # example: "she/her"
-  bio              : "CS undergraduate at Sun Yat-sen University (B.S. expected 2028). LLMs, vision-language models, and intelligent agents. ICML Gold Reviewer."
+  bio              : "CS undergraduate at Sun Yat-sen University (B.S. expected 2028). ICML Gold Reviewer."
   location         : "Guangzhou, China"
   employer         : "Sun Yat-sen University"
+  university_url   : "https://www.sysu.edu.cn/"
+  interests:
+    - Large language models
+    - Vision-language models
+    - Intelligent agents
+    - High-performance Computing
+    - Hardware acceleration
   uri              : # URL
   email            : "liuny7@mail2.sysu.edu.cn"
 
@@ -258,10 +265,7 @@ defaults:
       path: ""
       type: publications
     values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
+      layout: publication
   # _portfolio
   - scope:
       path: ""

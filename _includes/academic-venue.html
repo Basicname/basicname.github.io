@@ -1,0 +1,1 @@
+{{ include.paper.venue | escape }}{% if include.paper.award %} <span class="publication-award">{{ include.paper.award | escape }}</span>{% endif %}{% if include.paper.pages %} · pp. {{ include.paper.pages | escape }}{% endif %}
