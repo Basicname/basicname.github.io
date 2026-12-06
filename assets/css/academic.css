@@ -12,6 +12,20 @@
   font-weight: 700;
 }
 
+@font-face {
+  font-family: "Contact Brands";
+  src: url("../webfonts/fa-brands-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Contact Solid";
+  src: url("../webfonts/fa-solid-900.woff2") format("woff2");
+  font-weight: 900;
+  font-display: block;
+}
+
 :root {
   --surface: #fcfcf8;
   --ink: #23342e;
@@ -182,6 +196,13 @@ a:hover { text-decoration: underline; }
 }
 
 .profile-sidebar .contact-links { margin-block: 13px 15px; }
+
+.contact-links a { display: inline-flex; align-items: center; gap: 6px; }
+.contact-icon { display: inline-block; width: 1.1em; text-align: center; line-height: 1; }
+.contact-icon::before { font-family: "Contact Brands"; font-weight: 400; }
+.contact-icon-email::before { font-family: "Contact Solid"; font-weight: 900; content: "\f0e0"; }
+.contact-icon-scholar::before { content: "\e63b"; }
+.contact-icon-github::before { content: "\f09b"; }
 
 .affiliation {
   display: grid;

@@ -8,7 +8,7 @@ redirect_from:
 <article class="page-content prose" markdown="1">
 {% include academic-page-intro.html %}
 
-I’m Ningyuan Liu, a Computer Science undergraduate at [Sun Yat-sen University]({{ site.author.university_url }}). I conduct research in the **Human Cyber Physical Intelligence Integration Lab**, advised by [Prof. Keze Wang](https://kezewang.com/). I expect to graduate in 2028 and am applying to Ph.D. programs for Fall 2028.
+I’m Ningyuan Liu, a Computer Science undergraduate at [Sun Yat-sen University]({{ site.author.university_url }}). I conduct research in the **Human Cyber Physical Intelligence Integration Lab**, supervised by [Prof. Keze Wang](https://kezewang.com/). I expect to graduate in 2028 and am applying to Ph.D. programs for Fall 2028.
 
 My research lies at the intersection of machine learning, intelligent agents, and computing systems. I’m interested in advancing the capabilities, reliability, and efficiency of language and multimodal models. My work has appeared at **ICML, NeurIPS, ICLR, AAAI and so on**.
 
