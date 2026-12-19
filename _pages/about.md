@@ -25,7 +25,6 @@ I review for ICML, NeurIPS, and Transactions on Machine Learning Research (TMLR)
 ## Contact
 
 You can reach me at [{{ site.author.email }}](mailto:{{ site.author.email }}).
-You can also find my PCB projects on [OSHWHub](https://oshwhub.com/basicname?tab=works&locale=en).
 
 {% include academic-contact.html %}
 </article>

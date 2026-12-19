@@ -8,4 +8,5 @@ date: 2026-12-19
 venue: ICLR 2027
 authors: Qinglin Zeng, Jusheng Zhang, Jiangqi Huang, Luozhang Xu, Ningyuan Liu, Jin Jiang, Ming-Hsuan Yang, Wenhao Wang, Keze Wang
 conferenceurl: https://openreview.net/forum?id=fNWmDATSTU
+feature_order: 2.5
 ---
