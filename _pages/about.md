@@ -16,7 +16,7 @@ My research lies at the intersection of machine learning, intelligent agents, an
 
 {% include academic-interests.html %}
 
-My work includes expert coordination under cost and latency constraints ([KABB]({{ '/publication/2025-07-01-kabb' | relative_url }})), adaptive training with bandit-based agents ([MAT-Agent]({{ '/publication/2025-12-01-mat-agent' | relative_url }})), hallucination correction in large language models ([LLM-CAS]({{ '/publication/2026-02-01-llm-cas' | relative_url }})), and robust vision-language models ([GTMA]({{ '/publication/2026-04-01-gtma' | relative_url }})). My work has received over 150 citations on Google Scholar. See my [publications]({{ '/publications/' | relative_url }}) for the full list.
+My work includes expert coordination under cost and latency constraints ([KABB]({{ '/publication/2025-07-01-kabb' | relative_url }})), adaptive training with bandit-based agents ([MAT-Agent]({{ '/publication/2025-12-01-mat-agent' | relative_url }})), hallucination correction in large language models ([LLM-CAS]({{ '/publication/2026-02-01-llm-cas' | relative_url }})), and robust vision-language models ([GTMA]({{ '/publication/2026-04-01-gtma' | relative_url }})). My work has received over 200 citations on Google Scholar. See my [publications]({{ '/publications/' | relative_url }}) for the full list.
 
 ## Academic Service
 
